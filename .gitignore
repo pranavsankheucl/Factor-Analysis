@@ -1,0 +1,82 @@
+# Admin Files
+Planning-Documents/
+Preregistration/
+Presentations/
+Reference-Papers/
+
+# Archive Custom Folders
+Source_Code/src/Version1/archive/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.geojson
+*.kml
+*.mp3
+*.mp4
+*.mov
+*.jpeg
+*.png
+*.docx
+*.key
+# R
+.Rhistory
+*.DCT
+*.DTA
+*.FRQ
+*.FRW
+*.MAP
+*.ovr
+*.jpg
+*.png
+*.gif
+*.txt
+
+*.dbf
+*.prj
+*.shp
+*.shx
+*.cpg
+*.sbn
+*.sbx
+*.xml
+*.qpj
+*.sthlp
+*.toc
+*.stswp
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+.env
+*.key
+*_key.json
+*.textClipping
+*.zip

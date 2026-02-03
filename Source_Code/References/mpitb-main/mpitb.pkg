@@ -1,0 +1,35 @@
+v 3
+d mpitb - A toolbox for multidimensional poverty indices.
+d Nicolai Suppa, CED, UAB and OPHI
+d Distribution-Date: 14nov2022
+
+f mpitb.ado
+f _mpitb_set.ado
+f _mpitb_est.ado
+f _mpitb_estcot.ado
+f _mpitb_rframe.ado
+f _mpitb_stores.ado
+f _mpitb_gafvars.ado
+f _mpitb_setwgts.ado
+f _mpitb_show.ado
+f _mpitb_refsh.ado
+f _mpitb_ctyselect.ado
+f _mpitb_assoc.ado
+f mpitb.sthlp
+f mpitb_set.sthlp
+f mpitb_est.sthlp
+f mpitb_estcot.sthlp
+f mpitb_rframe.sthlp
+f mpitb_stores.sthlp
+f mpitb_gafvars.sthlp
+f mpitb_setwgts.sthlp
+f mpitb_show.sthlp
+f mpitb_refsh.sthlp
+f mpitb_ctyselect.sthlp
+f mpitb_assoc.sthlp
+
+f mpitb_intro/cdta/syn_ABC_cdta.dta
+f mpitb_intro/cdta/syn_DEF_cdta.dta
+f mpitb_intro/cdta/syn_GHI_cdta.dta
+f mpitb_intro/syn_cdta.dta
+f mpitb_intro/mpitb_intro.do
